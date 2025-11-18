@@ -34,7 +34,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         // echo 'Sin conexión: ' . $e->getMessage();
         $message = "Se ha producido un error. Inténtelo más tarde.";
     }
-    require_once("./menu.php");
 }
 
 ?>
@@ -48,6 +47,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 
 <body>
+    <?php require_once( './menu.php'); ?>
     <h1>Login</h1>
     <p><?php echo $message; ?></p>
 
@@ -61,4 +61,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <input type="submit" name="submit" id="submit" value="Enviar">
     </form>
 </body>
+
 </html>
