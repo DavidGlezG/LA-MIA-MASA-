@@ -9,9 +9,9 @@ if(!isset($_SESSION["rol"])){
 
 $conecta = new PDO('mysql:host=localhost;dbname=pizzerialamiamasa', 'root', '');
 $query = "SELECT id, nombre, precio, imagen FROM pizzas";
-$consulta = $conecta->prepare($query);
-$consulta->execute();
-$pizzas = $consulta->fetchAll(PDO::FETCH_ASSOC);
+$consultaIng = $conecta->prepare($query);
+$consultaIng->execute();
+$ingredientes= $consultaIng->fetchAll(PDO::FETCH_ASSOC);
 ?>
 <!DOCTYPE html>
 <html lang="es">
